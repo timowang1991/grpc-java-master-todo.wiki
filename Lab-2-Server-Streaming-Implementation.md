@@ -70,7 +70,7 @@ public class GreetServiceImpl extends GreetServiceGrpc.GreetServiceImplBase {
 ```
 
 ## Step 3: `GreetingServer`
-* stop the previous the run and rerun the server by clicking the play button
+* stop the previous run and rerun the server by clicking the play button
 ![截圖 2019-11-20 下午8 06 09](https://user-images.githubusercontent.com/5511042/69237723-46ac7880-0bd1-11ea-9f48-7b4b6bb7dc30.png)
 
 ## Step 4: `GreetingClient`
